@@ -48,7 +48,7 @@ class HomeScreen extends StatelessWidget {
                     fit: BoxFit.cover,
                   ),
                 ),
-                // ВОТ ОНИ — твои сердечки ❤️
+                // сердечки ❤️
                 Positioned(
                   top: 8,
                   right: 8,
